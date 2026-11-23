@@ -33,20 +33,3 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[dst_len + offset] = '\0';
 	return (dst_len + ft_strlen(src));
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	char	dst[20];
-// 	size_t	len;
-
-// 	if (argc != 3)
-// 	{
-// 		printf("Usage: %s <string1> <string2>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	ft_strlcpy(dst, argv[1], sizeof(dst));
-// 	printf("Before: %s\n", dst);
-// 	len = ft_strlcat(dst, argv[2], sizeof(dst));
-// 	printf("After: %s\nDestination length + Source length: %zu\n", dst, len);
-// 	return (0);
-// }

@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 12:11:07 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 19:03:29 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/11/23 19:59:27 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,7 +45,6 @@ char	*ft_itoa(int n)
 		return (NULL);
 	if (num < 0)
 		num = -num;
-	result[len] = '\0';
 	while (len--)
 	{
 		if (n < 0 && !len)
@@ -58,21 +57,3 @@ char	*ft_itoa(int n)
 	}
 	return (result);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	int		n;
-// 	char	*result;
-
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <number>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	n = ft_atoi(argv[1]);
-// 	result = ft_itoa(n);
-// 	printf("Input: %s\n", argv[1]);
-// 	printf("Result: %s\n", result);
-// 	free(result);
-// 	return (0);
-// }

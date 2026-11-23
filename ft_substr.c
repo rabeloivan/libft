@@ -30,24 +30,3 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	ft_strlcpy(result, s + start, len + 1);
 	return (result);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	int		start;
-// 	int		len;
-// 	char	*result;
-
-// 	if (argc != 4)
-// 	{
-// 		printf("Usage: %s <string> <start> <len>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	start = ft_atoi(argv[2]);
-// 	len = ft_atoi(argv[3]);
-// 	result = ft_substr(argv[1], (unsigned int)start, (size_t)len);
-// 	if (!result)
-// 		return (1);
-// 	printf("Result: %s\n", result);
-// 	free(result);
-// 	return (0);
-// }

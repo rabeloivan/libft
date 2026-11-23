@@ -31,20 +31,3 @@ char	*ft_strchr(const char *s, int c)
 		return (str + offset);
 	return (NULL);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	char	*result;
-
-// 	if (argc != 3 || argv[2][1] != '\0')
-// 	{
-// 		printf("Usage: %s <string> <character>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	result = ft_strchr(argv[1], (unsigned char)argv[2][0]);
-// 	if (result)
-// 		printf("Found at offset %td: %s\n", result - argv[1], result);
-// 	else
-// 		printf("Not found.\n");
-// 	return (0);
-// }

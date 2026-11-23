@@ -28,26 +28,3 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	size_t	bytes;
-// 	char	ptr[20];
-
-// 	if (argc != 3 || argv[2][1] != '\0')
-// 	{
-// 		printf("Usage: %s <string> <character>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	bytes = ft_strlen(argv[1]);
-// 	if (bytes >= sizeof(ptr))
-// 	{
-// 		printf("Error: byte count exceeds buffer size.\n");
-// 		return (1);
-// 	}
-// 	ft_memcpy(ptr, argv[1], bytes + 1);
-// 	printf("Before: %s\n", ptr);
-// 	ft_memset(ptr, (unsigned char)argv[2][0], bytes);
-// 	printf("After: %s\n", ptr);
-// 	return (0);
-// }

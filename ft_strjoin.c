@@ -31,20 +31,3 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	ft_strlcat(result, s2, total_len + 1);
 	return (result);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	char	*result;
-
-// 	if (argc != 3)
-// 	{
-// 		printf("Usage: %s <string1> <string2>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	result = ft_strjoin(argv[1], argv[2]);
-// 	if (!result)
-// 		return (1);
-// 	printf("Result: %s\n", result);
-// 	free(result);
-// 	return (0);
-// }

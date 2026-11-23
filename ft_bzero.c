@@ -16,29 +16,3 @@ void	ft_bzero(void *s, size_t n)
 {
 	ft_memset(s, 0, n);
 }
-
-// int	main(void)
-// {
-// 	size_t	bytes;
-// 	char	ptr[5] = {'a', 'b', 'c', 'd', 'e'};
-// 	size_t	offset;
-
-// 	bytes = sizeof(ptr);
-// 	printf("Before: ");
-// 	offset = 0;
-// 	while (offset < bytes)
-// 	{
-// 		printf("%c ", ptr[offset]);
-// 		offset++;
-// 	}
-// 	ft_bzero(ptr, bytes);
-// 	printf("\nAfter: ");
-// 	offset = 0;
-// 	while (offset < bytes)
-// 	{
-// 		printf("%d ", ptr[offset]);
-// 		offset++;
-// 	}
-// 	printf("\n");
-// 	return (0);
-// }

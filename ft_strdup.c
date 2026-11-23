@@ -24,20 +24,3 @@ char	*ft_strdup(const char *s)
 	ft_strlcpy(dup, s, len + 1);
 	return (dup);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	char	*dup;
-
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <string>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	dup = ft_strdup(argv[1]);
-// 	if (!dup)
-// 		return (1);
-// 	printf("Original: %s\nCopy: %s\n", argv[1], dup);
-// 	free(dup);
-// 	return (0);
-// }

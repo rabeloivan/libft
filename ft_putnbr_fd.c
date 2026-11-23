@@ -30,15 +30,3 @@ void	ft_putnbr_fd(int n, int fd)
 	else
 		ft_putchar_fd(num + '0', fd);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <integer>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	ft_putnbr_fd(ft_atoi(argv[1]), STDOUT_FILENO);
-// 	ft_putchar_fd('\n', STDOUT_FILENO);
-// 	return (0);
-// }

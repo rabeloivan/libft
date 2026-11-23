@@ -29,24 +29,3 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	}
 	return (NULL);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	int		len;
-// 	char	*result;
-
-// 	if (argc != 4)
-// 	{
-// 		printf("Usage: %s <big_string> <little_string> <len>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	len = ft_atoi(argv[3]);
-// 	if (len < 0)
-// 		return (1);
-// 	result = ft_strnstr(argv[1], argv[2], (size_t)len);
-// 	if (result)
-// 		printf("Found at offset %ld: %s\n", result - argv[1], result);
-// 	else
-// 		printf("Not found\n");
-// 	return (0);
-// }

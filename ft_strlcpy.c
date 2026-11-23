@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 10:52:28 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 18:41:44 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/11/23 19:52:11 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,35 +14,19 @@
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
-	size_t	offset;
+	size_t	len;
 
-	offset = 0;
+	len = 0;
 	if (size > 0)
 	{
-		while (offset < size - 1 && src[offset])
+		while (len < size - 1 && src[len])
 		{
-			dst[offset] = src[offset];
-			offset++;
+			dst[len] = src[len];
+			len++;
 		}
-		dst[offset] = '\0';
+		dst[len] = '\0';
 	}
-	while (src[offset])
-		offset++;
-	return (offset);
+	while (src[len])
+		len++;
+	return (len);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	size_t	len;
-// 	char	dst[20];
-
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <string>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	len = ft_strlcpy(dst, argv[1], sizeof(dst));
-// 	printf("Source: %s\nDestination: %s\n", argv[1], dst);
-// 	printf("Source length: %zu\n", len);
-// 	return (0);
-// }

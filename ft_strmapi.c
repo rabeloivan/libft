@@ -32,26 +32,3 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	}
 	return (result);
 }
-
-// static char	ft_toupper_wrapper(unsigned int offset, char character)
-// {
-// 	(void)offset;
-// 	return ((char)ft_toupper((unsigned char)character));
-// }
-
-// int	main(int argc, char **argv)
-// {
-// 	char	*result;
-
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <string>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	result = ft_strmapi(argv[1], ft_toupper_wrapper);
-// 	if (!result)
-// 		return (1);
-// 	printf("Result: %s\n", result);
-// 	free(result);
-// 	return (0);
-// }

@@ -16,22 +16,3 @@ void	ft_putchar_fd(char c, int fd)
 {
 	write(fd, &c, 1);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	size_t	offset;
-
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <string>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	offset = 0;
-// 	while (argv[1][offset])
-// 	{
-// 		ft_putchar_fd(argv[1][offset], STDOUT_FILENO);
-// 		offset++;
-// 	}
-// 	ft_putchar_fd('\n', STDOUT_FILENO);
-// 	return (0);
-// }

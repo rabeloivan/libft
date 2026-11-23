@@ -22,15 +22,3 @@ void	ft_putstr_fd(char *s, int fd)
 		s++;
 	}
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <string>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	ft_putstr_fd(argv[1], STDOUT_FILENO);
-// 	ft_putchar_fd('\n', STDOUT_FILENO);
-// 	return (0);
-// }

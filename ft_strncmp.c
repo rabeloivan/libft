@@ -25,27 +25,3 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return (0);
 }
-
-// int	main(int argc, char **argv)
-// {
-// 	size_t	len;
-// 	size_t	offset;
-
-// 	if (argc != 4)
-// 	{
-// 		printf("Usage: %s <string1> <string2> <len>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	len = ft_atoi(argv[3]);
-// 	offset = 0;
-// 	while (offset < len && argv[1][offset] == argv[2][offset])
-// 		offset++;
-// 	if (offset < len)
-// 		printf("%d (%c) - %d (%c) = %d\n",
-// 			argv[1][offset], argv[1][offset],
-// 			argv[2][offset], argv[2][offset],
-// 			ft_strncmp(argv[1], argv[2], len));
-// 	else
-// 		printf("0\n");
-// 	return (0);
-// }

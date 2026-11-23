@@ -25,25 +25,3 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 		offset++;
 	}
 }
-
-// static void	ft_toupper_wrapper(unsigned int offset, char *str)
-// {
-// 	(void)offset;
-// 	*str = (char)ft_toupper((unsigned char)*str);
-// }
-
-// int	main(int argc, char **argv)
-// {
-// 	char	*str;
-
-// 	if (argc != 2)
-// 	{
-// 		printf("Usage: %s <string>\n", argv[0]);
-// 		return (1);
-// 	}
-// 	str = argv[1];
-// 	printf("Before: %s\n", str);
-// 	ft_striteri(str, ft_toupper_wrapper);
-// 	printf("After: %s\n", str);
-// 	return (0);
-// }
