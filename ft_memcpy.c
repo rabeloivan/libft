@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 13:44:24 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 18:12:27 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 18:55:10 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,15 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	unsigned char		*dest_ptr;
 	const unsigned char	*src_ptr;
-	size_t				offset;
+	size_t				pos;
 
 	dest_ptr = (unsigned char *)dest;
 	src_ptr = (const unsigned char *)src;
-	offset = 0;
-	while (offset < n)
+	pos = 0;
+	while (pos < n)
 	{
-		dest_ptr[offset] = src_ptr[offset];
-		offset++;
+		dest_ptr[pos] = src_ptr[pos];
+		pos++;
 	}
 	return (dest);
 }

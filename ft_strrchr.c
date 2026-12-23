@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 11:22:22 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 11:03:06 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 19:05:11 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,19 @@
 
 char	*ft_strrchr(const char *s, int c)
 {
-	unsigned char	byte;
 	char			*str;
-	size_t			offset;
+	unsigned char	byte;
+	size_t			pos;
 
-	byte = (unsigned char)c;
 	str = (char *)s;
-	offset = ft_strlen(s);
+	byte = (unsigned char)c;
+	pos = ft_strlen(s);
 	if (byte == '\0')
-		return (str + offset);
-	while (offset--)
+		return (str + pos);
+	while (pos--)
 	{
-		if ((unsigned char)str[offset] == byte)
-			return (str + offset);
+		if ((unsigned char)str[pos] == byte)
+			return (str + pos);
 	}
 	return (NULL);
 }

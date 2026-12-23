@@ -3,6 +3,8 @@ NAME	= libft.a
 CC		= cc
 CFLAGS	= -Wall -Wextra -Werror
 
+HEADER	= libft.h
+
 AR		= ar rcs
 RM		= rm -f
 
@@ -23,7 +25,7 @@ all: $(NAME)
 $(NAME): $(OBJS)
 	$(AR) $@ $^
 
-%.o: %.c libft.h
+%.o: %.c $(HEADER)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:

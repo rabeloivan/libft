@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 16:21:52 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/23 19:53:11 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 18:55:06 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,16 +16,16 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	const unsigned char	*ptr1;
 	const unsigned char	*ptr2;
-	size_t				offset;
+	size_t				pos;
 
 	ptr1 = (const unsigned char *)s1;
 	ptr2 = (const unsigned char *)s2;
-	offset = 0;
-	while (offset < n)
+	pos = 0;
+	while (pos < n)
 	{
-		if (ptr1[offset] != ptr2[offset])
-			return (ptr1[offset] - ptr2[offset]);
-		offset++;
+		if (ptr1[pos] != ptr2[pos])
+			return (ptr1[pos] - ptr2[pos]);
+		pos++;
 	}
 	return (0);
 }

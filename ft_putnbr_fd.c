@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 00:34:19 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 19:11:17 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 18:52:07 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,19 +14,15 @@
 
 void	ft_putnbr_fd(int n, int fd)
 {
-	long	num;
+	long	long_n;
 
-	num = (long)n;
-	if (num < 0)
+	long_n = (long)n;
+	if (long_n < 0)
 	{
 		ft_putchar_fd('-', fd);
-		num = -num;
+		long_n = -long_n;
 	}
-	if (num > 9)
-	{
-		ft_putnbr_fd(num / 10, fd);
-		ft_putchar_fd((num % 10) + '0', fd);
-	}
-	else
-		ft_putchar_fd(num + '0', fd);
+	if (long_n > 9)
+		ft_putnbr_fd(long_n / 10, fd);
+	ft_putchar_fd((long_n % 10) + '0', fd);
 }

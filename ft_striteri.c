@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 12:10:39 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 19:08:00 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 18:55:26 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,14 @@
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 {
-	unsigned int	offset;
+	unsigned int	pos;
 
 	if (!s || !f)
 		return ;
-	offset = 0;
-	while (s[offset])
+	pos = 0;
+	while (s[pos])
 	{
-		f(offset, &s[offset]);
-		offset++;
+		f(pos, &s[pos]);
+		pos++;
 	}
 }

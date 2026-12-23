@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 12:10:53 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 19:08:37 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 19:58:47 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
-	char	*result;
 	size_t	len;
-	size_t	offset;
+	char	*result;
+	size_t	pos;
 
 	if (!s || !f)
 		return (NULL);
@@ -24,11 +24,11 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	result = ft_calloc(len + 1, sizeof(char));
 	if (!result)
 		return (NULL);
-	offset = 0;
-	while (s[offset])
+	pos = 0;
+	while (s[pos])
 	{
-		result[offset] = f((unsigned int)offset, s[offset]);
-		offset++;
+		result[pos] = f((unsigned int)pos, s[pos]);
+		pos++;
 	}
 	return (result);
 }

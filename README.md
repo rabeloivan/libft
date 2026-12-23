@@ -2,6 +2,12 @@
 
 # Libft
 
+*Your very first own library*
+
+## Summary
+
+*This project involves coding a C library that will include numerous general purpose functions for your programs.*
+
 ## Description
 
 In this project, I implement my own versions of functions from the C standard library, together with additional functions, to understand how they work and to reuse them in future 42 projects.
@@ -42,13 +48,13 @@ These functions rely on no external functions, except `ft_calloc()` and `ft_strd
 
 **Prototypes:**
 ```c
-int	ft_isalpha(int c);
-int	ft_isdigit(int c);
-int	ft_isalnum(int c);
-int	ft_isascii(int c);
-int	ft_isprint(int c);
-int	ft_toupper(int c);
-int	ft_tolower(int c);
+int ft_isalpha(int c);
+int ft_isdigit(int c);
+int ft_isalnum(int c);
+int ft_isascii(int c);
+int ft_isprint(int c);
+int ft_toupper(int c);
+int ft_tolower(int c);
 ```
 
 | Function | Description | Return Value |
@@ -67,12 +73,12 @@ As required by the subject, the classification functions return `1` if the chara
 
 **Prototypes:**
 ```c
-void	*ft_memset(void *s, int c, size_t n);
-void	ft_bzero(void *s, size_t n);
-void	*ft_memcpy(void *dest, const void *src, size_t n);
-void	*ft_memmove(void *dest, const void *src, size_t n);
-void	*ft_memchr(const void *s, int c, size_t n);
-int	ft_memcmp(const void *s1, const void *s2, size_t n);
+void    *ft_memset(void *s, int c, size_t n);
+void    ft_bzero(void *s, size_t n);
+void    *ft_memcpy(void *dest, const void *src, size_t n);
+void    *ft_memmove(void *dest, const void *src, size_t n);
+void    *ft_memchr(const void *s, int c, size_t n);
+int     ft_memcmp(const void *s1, const void *s2, size_t n);
 ```
 
 | Function | Description | Return Value |
@@ -88,13 +94,13 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n);
 
 **Prototypes:**
 ```c
-size_t	ft_strlen(const char *s);
-size_t	ft_strlcpy(char *dst, const char *src, size_t size);
-size_t	ft_strlcat(char *dst, const char *src, size_t size);
-char	*ft_strchr(const char *s, int c);
-char	*ft_strrchr(const char *s, int c);
-int	ft_strncmp(const char *s1, const char *s2, size_t n);
-char	*ft_strnstr(const char *big, const char *little, size_t len);
+size_t  ft_strlen(const char *s);
+size_t  ft_strlcpy(char *dst, const char *src, size_t size);
+size_t  ft_strlcat(char *dst, const char *src, size_t size);
+char    *ft_strchr(const char *s, int c);
+char    *ft_strrchr(const char *s, int c);
+int     ft_strncmp(const char *s1, const char *s2, size_t n);
+char    *ft_strnstr(const char *big, const char *little, size_t len);
 ```
 
 | Function | Description | Return Value |
@@ -111,9 +117,9 @@ char	*ft_strnstr(const char *big, const char *little, size_t len);
 
 **Prototypes:**
 ```c
-int	ft_atoi(const char *nptr);
-void	*ft_calloc(size_t nmemb, size_t size);
-char	*ft_strdup(const char *s);
+int     ft_atoi(const char *nptr);
+void    *ft_calloc(size_t nmemb, size_t size);
+char    *ft_strdup(const char *s);
 ```
 
 | Function | Description | Return Value |
@@ -128,17 +134,17 @@ Functions that are either not included in the libc or exist there in a different
 
 **Prototypes:**
 ```c
-char	*ft_substr(char const *s, unsigned int start, size_t len);
-char	*ft_strjoin(char const *s1, char const *s2);
-char	*ft_strtrim(char const *s1, char const *set);
-char	**ft_split(char const *s, char c);
-char	*ft_itoa(int n);
-char	*ft_strmapi(char const *s, char (*f)(unsigned int, char));
-void	ft_striteri(char *s, void (*f)(unsigned int, char*));
-void	ft_putchar_fd(char c, int fd);
-void	ft_putstr_fd(char *s, int fd);
-void	ft_putendl_fd(char *s, int fd);
-void	ft_putnbr_fd(int n, int fd);
+char    *ft_substr(char const *s, unsigned int start, size_t len);
+char    *ft_strjoin(char const *s1, char const *s2);
+char    *ft_strtrim(char const *s1, char const *set);
+char    **ft_split(char const *s, char c);
+char    *ft_itoa(int n);
+char    *ft_strmapi(char const *s, char (*f)(unsigned int, char));
+void    ft_striteri(char *s, void (*f)(unsigned int, char*));
+void    ft_putchar_fd(char c, int fd);
+void    ft_putstr_fd(char *s, int fd);
+void    ft_putendl_fd(char *s, int fd);
+void    ft_putnbr_fd(int n, int fd);
 ```
 
 | Function | Description | Return Value |
@@ -162,9 +168,9 @@ These functions operate on `t_list`, declared in `libft.h`:
 ```c
 typedef struct s_list
 {
-	void			*content;
-	struct s_list	*next;
-}				t_list;
+    void            *content;
+    struct s_list   *next;
+}   t_list;
 ```
 
 - `content` — the data stored in the node. Using `void *` allows any type of data.
@@ -172,15 +178,15 @@ typedef struct s_list
 
 **Prototypes:**
 ```c
-t_list	*ft_lstnew(void *content);
-void	ft_lstadd_front(t_list **lst, t_list *new);
-unsigned int	ft_lstsize(t_list *lst);
-t_list	*ft_lstlast(t_list *lst);
-void	ft_lstadd_back(t_list **lst, t_list *new);
-void	ft_lstdelone(t_list *lst, void (*del)(void *));
-void	ft_lstclear(t_list **lst, void (*del)(void *));
-void	ft_lstiter(t_list *lst, void (*f)(void *));
-t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
+t_list          *ft_lstnew(void *content);
+void            ft_lstadd_front(t_list **lst, t_list *new);
+unsigned int    ft_lstsize(t_list *lst);
+t_list          *ft_lstlast(t_list *lst);
+void            ft_lstadd_back(t_list **lst, t_list *new);
+void            ft_lstdelone(t_list *lst, void (*del)(void *));
+void            ft_lstclear(t_list **lst, void (*del)(void *));
+void            ft_lstiter(t_list *lst, void (*f)(void *));
+t_list          *ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
 ```
 
 | Function | Description | Return Value |
@@ -281,12 +287,16 @@ Forward copy:   a b a b a b a   (bytes overwritten before being read)
 Backward copy:  a b a b c d e   (correct result)
 ```
 
+The same example, step by step:
+
+![Forward copy overwriting bytes before reading them, and backward copy producing the correct result](memmove-overlap.png)
+
 ### Implementation Notes
 
 - **No global variables** — as required by the subject.
-- **`static` helpers** — as required by the subject, helper functions are declared `static`, which limits them to their own file: `ft_count_words()`, `ft_get_word_len()` and `ft_free_result()` in `ft_split.c`, and `ft_get_alloc_len()` in `ft_itoa.c`.
+- **`static` helpers** — as required by the subject, helper functions are declared `static`, which limits them to their own file: `count_words()`, `get_word_len()` and `free_result()` in `ft_split.c`, and `get_alloc_len()` in `ft_itoa.c`.
 - **Function reuse** — functions build on each other instead of repeating logic. For example, `ft_bzero()` calls `ft_memset()`, `ft_isalnum()` combines `ft_isalpha()` and `ft_isdigit()`, `ft_lstadd_back()` uses `ft_lstlast()`, and `ft_lstclear()` calls `ft_lstdelone()` for each node.
-- **Number conversion** — `ft_putnbr_fd()` uses **recursion**: it divides the number by 10 repeatedly, stacking the calls on the call stack. As those calls return, the modulo operator (`%`) yields each digit, which is printed in the correct order. `ft_itoa()` first counts the characters with `ft_get_alloc_len()`, allocates the string and then fills it from the last digit to the first.
+- **Number conversion** — `ft_putnbr_fd()` uses **recursion**: it divides the number by 10 repeatedly, stacking the calls on the call stack. As those calls return, the modulo operator (`%`) yields each digit, which is printed in the correct order. `ft_itoa()` first counts the characters with `get_alloc_len()`, allocates the string and then fills it from the last digit to the first.
 - **Repository layout** — as required by the subject, all files are placed at the root of the repository, where `libft.a` is also created with the `ar` command.
 
 ## Instructions
@@ -387,15 +397,4 @@ Hello, Libft
 
 ### AI Usage
 
-No AI tools were used to write the project's code. AI was used to learn the concepts behind the project.
-
-#### Learning
-
-I used [learnharness](https://github.com/amosblomqvist/learnharness) as a tutor: an AI-agent-based learning tool that builds a knowledge graph and teaches concepts step by step, starting from the learner's current understanding. It did not provide code: its explanations used memory diagrams, pointer layouts and step-by-step graphical explanations, and I implemented the functions myself.
-
-**Topics covered:**
-
-- **Overlapping memory** — the overlap between `src` and `dest` in `ft_memmove()`, to understand why the copy direction matters, before implementing and testing it.
-- **Integer overflow** — how `nmemb * size` can overflow in `ft_calloc()`.
-- **Pointer arrays and linked lists** — the pointer-array layout of `ft_split()` and the node structure of `ft_lstmap()`, to understand the correct order for freeing memory and what happens when an allocation fails partway through.
-- **Integer conversion** — edge cases of `ft_atoi()` and `ft_itoa()`, such as `INT_MIN`, leading whitespace and sign handling.
+No AI tools were used to write the project's code. AI was used to learn the concepts behind the project and to help write this README.

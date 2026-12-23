@@ -6,13 +6,13 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/30 12:11:07 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/23 19:59:27 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 19:58:42 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t	ft_get_alloc_len(long num)
+static size_t	get_alloc_len(long num)
 {
 	size_t	len;
 
@@ -34,17 +34,17 @@ static size_t	ft_get_alloc_len(long num)
 
 char	*ft_itoa(int n)
 {
-	long	num;
+	long	long_n;
 	size_t	len;
 	char	*result;
 
-	num = (long)n;
-	len = ft_get_alloc_len(num);
+	long_n = (long)n;
+	len = get_alloc_len(long_n);
 	result = ft_calloc(len + 1, sizeof(char));
 	if (!result)
 		return (NULL);
-	if (num < 0)
-		num = -num;
+	if (long_n < 0)
+		long_n = -long_n;
 	while (len--)
 	{
 		if (n < 0 && !len)
@@ -52,8 +52,8 @@ char	*ft_itoa(int n)
 			result[len] = '-';
 			break ;
 		}
-		result[len] = (num % 10) + '0';
-		num /= 10;
+		result[len] = (long_n % 10) + '0';
+		long_n /= 10;
 	}
 	return (result);
 }

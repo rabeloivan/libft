@@ -6,7 +6,7 @@
 /*   By: irabelo <irabelo@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 10:52:19 by irabelo           #+#    #+#             */
-/*   Updated: 2026/11/05 18:04:41 by irabelo          ###   ########.fr       */
+/*   Updated: 2026/12/23 18:55:17 by irabelo          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,15 +16,15 @@ void	*ft_memset(void *s, int c, size_t n)
 {
 	unsigned char	*ptr;
 	unsigned char	byte;
-	size_t			offset;
+	size_t			pos;
 
 	ptr = (unsigned char *)s;
 	byte = (unsigned char)c;
-	offset = 0;
-	while (offset < n)
+	pos = 0;
+	while (pos < n)
 	{
-		ptr[offset] = byte;
-		offset++;
+		ptr[pos] = byte;
+		pos++;
 	}
 	return (s);
 }
